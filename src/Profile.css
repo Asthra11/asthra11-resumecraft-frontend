@@ -1,0 +1,336 @@
+/* Background */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #334155
+    );
+
+    min-height:100vh;
+}
+
+/* Main Page */
+
+.page{
+    padding:30px;
+}
+
+/* Title */
+
+.title{
+    text-align:center;
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+/* Subtitle */
+
+.subtitle{
+    text-align:center;
+    color:#64748b;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+/* Two Column Layout */
+
+.main-container{
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+}
+
+/* Left Side */
+
+.form-container{
+    flex:5;
+}
+
+/* Right Side */
+
+.preview-container{
+
+    flex:5;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+}
+.preview-container h2{
+
+    text-align:center;
+
+    color:#2563eb;
+
+}
+
+/* Form Cards */
+
+.section{
+
+    background:#ffffff;
+
+    color:#1e293b;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+}
+.section h2{
+
+    color:#2563eb;
+
+    text-align:center;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+}
+.section h3{
+
+    color:#334155;
+
+    margin-top:20px;
+
+    margin-bottom:10px;
+
+}
+/* Inputs */
+
+input,
+textarea{
+
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    margin-bottom:15px;
+
+    border:1px solid #d1d5db;
+    border-radius:10px;
+
+    font-size:15px;
+
+    box-sizing:border-box;
+}
+
+/* Focus */
+
+input:focus,
+textarea:focus{
+
+    outline:none;
+    border-color:#2563eb;
+}
+
+/* Buttons */
+
+button{
+
+    width:100%;
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+
+    margin-top:15px;
+
+    transition:.3s;
+}
+
+/* Save Button */
+
+.save-btn{
+
+    background:#2563eb;
+}
+
+.save-btn:hover{
+
+    background:#1d4ed8;
+}
+
+/* Download */
+
+.download-btn{
+
+    background:#10b981;
+}
+
+.download-btn:hover{
+
+    background:#059669;
+}
+.preview-container h1{
+
+    text-align:center;
+    color:#111827;
+    font-size:34px;
+    margin-bottom:5px;
+}
+
+.preview-title{
+
+    text-align:center;
+    color:#2563eb;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.preview-container h3{
+
+    color:#2563eb;
+    margin-top:20px;
+}
+
+.preview-container p{
+
+    color:#374151;
+    line-height:1.7;
+    margin:6px 0;
+}
+.resume-paper{
+
+    width:794px;
+
+    min-height:1123px;
+
+    background:white;
+
+    padding:50px;
+
+    color:#1e293b;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+    border-radius:8px;
+
+    transform:scale(0.8);
+
+    transform-origin:top center;
+
+}
+.resume-section {
+    margin-top: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+.resume-section h2 {
+    color: #2563eb;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    text-align: left;
+}
+
+.resume-section p {
+    text-align: left;
+    line-height: 1.8;
+    color: #374151;
+    margin: 6px 0;
+}
+.resume-section ul {
+    margin: 10px 0 0 20px;
+    padding-left: 20px;
+}
+
+.resume-section li {
+    margin-bottom: 8px;
+    color: #374151;
+    line-height: 1.8;
+}
+.resume-name{
+    text-align:center;
+    font-size:34px;
+    font-weight:bold;
+    color:#1e293b;
+    margin-bottom:5px;
+}
+
+.resume-subtitle{
+    text-align:center;
+    color:#2563eb;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.resume-contact{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+
+    font-size:14px;
+
+    color:#475569;
+
+    border-bottom:2px solid #2563eb;
+
+    padding-bottom:15px;
+
+    margin-bottom:25px;
+
+}
+.resume-address{
+    text-align:center;
+    color:#64748b;
+    font-size:14px;
+    margin-bottom:20px;
+}
+.resume-section h3{
+    margin: 0;
+    font-size: 18px;
+    color: #111827;
+    font-weight: 600;
+}
+
+.resume-section p{
+    margin: 6px 0;
+    color: #4b5563;
+}
+.delete-btn {
+
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+
+    background:#dc2626;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+}
+
+.delete-btn:hover{
+
+    background:#b91c1c;
+
+}
