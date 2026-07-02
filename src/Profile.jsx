@@ -45,7 +45,7 @@ const loadProfile = async (email) => {
   try {
 
     const response = await axios.get(
-      `http://localhost:8080/api/profile/email/${email}`
+      `https://asthra11-resumecraft-backend-production.up.railway.app/api/profile/email/${email}`
     );
 
     const profile = response.data;
@@ -91,7 +91,7 @@ setLinkedin(profile.linkedin || "");
 if (profileId) {
 
   response = await axios.put(
-    `http://localhost:8080/api/profile/${profileId}`,
+    `https://asthra11-resumecraft-backend-production.up.railway.app/api/profile/${profileId}`,
     {
       fullName,
       email,
@@ -115,7 +115,7 @@ if (profileId) {
 } else {
 
   response = await axios.post(
-    "http://localhost:8080/api/profile/create",
+    "https://asthra11-resumecraft-backend-production.up.railway.app/api/profile/create",
     {
       fullName,
       email,
@@ -166,7 +166,7 @@ const deleteProfile = async () => {
   try {
 
     await axios.delete(
-      `http://localhost:8080/api/profile/${profileId}`
+      `https://asthra11-resumecraft-backend-production.up.railway.app/api/profile/${profileId}`
     );
 
     alert("Profile Deleted Successfully!");
@@ -190,7 +190,7 @@ const downloadResume = () => {
     }
 
     window.open(
-      `http://localhost:8080/api/profile/resume/${profileId}`,
+      `https://asthra11-resumecraft-backend-production.up.railway.app/api/profile/resume/${profileId}`,
       "_blank"
     );
   };
