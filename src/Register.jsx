@@ -9,7 +9,7 @@ function Register() {
   const registerUser = async () => {
     try {
       const response = await axios.post(
-        "https://asthra11-resumecraft-backend-production.up.railway.app/api/users/register",
+        "https://asthra11-resumecraft-backend.onrender.com/api/users/register",
         {
           name,
           email,
